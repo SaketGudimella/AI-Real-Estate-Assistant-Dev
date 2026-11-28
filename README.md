@@ -1,6 +1,6 @@
  
 
-
+ 
 ## 🌟 Overview
 
 The AI Real Estate Assistant is a modern, conversational AI platform helping users find properties through natural language. Built with a **FastAPI** backend and **Next.js** frontend, it features semantic search, hybrid agent routing, and real-time analytics.
